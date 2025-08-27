@@ -1,0 +1,332 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.header {
+    position: absolute;
+    top: 40px;
+    left: 0;
+    width: 100%;
+    padding: 20px 10%;
+    background: transparent;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+}
+
+.logo{
+    font-size: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    color: #fff;
+}
+
+.navbar a {
+    font-size: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    color:  #fff;
+    margin-left: 35px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.home {
+    background: url(images/italianbg.jpg) no-repeat;
+    background-position: 0% 20%;
+    background-size: cover;
+    display: flex;
+    justify-content: flex-start;
+    height: 900px;
+}
+
+.home-content{
+    width: 900px;
+    height: 700px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-left: 150px;
+}
+
+.line-title{
+    font-size: 70px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    color: white;
+    margin-top: 250px;
+    margin-bottom: 25px;
+}
+
+.bottom-line {
+    font-size: 18px;
+    color: white;
+    font-weight: 100;
+    margin-bottom: 240px;
+    flex-wrap: wrap;
+}
+
+
+.bottom-line span{
+    font-style: italic;
+}
+
+.home-btn {
+    width: 260px;
+    height: 70px;
+    padding: 20px;
+    background: white;
+    font-size: 15px;
+    font-weight: 100;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(158, 148, 130);
+    border: none;
+}
+
+.content1{
+    height: 250px;
+    background-color: #798059;
+    color: white;
+}
+
+.section-content1{
+    display: flex;
+    justify-content: space-around;
+    align-items: centers;
+    flex-direction: row;
+    text-align: center;
+}
+
+.section-content1 h4{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 100;
+    margin-top: 70px;
+}
+
+.section-content1 p{
+    margin-top: 30px;
+    font-size: 17px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.content2{
+    height: 580px;
+}
+
+.section-content2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.section-content2 h3{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 100;
+    margin-top: 130px;
+    margin-bottom: 40px;
+    color:  #798059;
+}
+
+.learn{
+    font-size: 21px;
+    font-family: 'Times New Roman', Times, serif;
+    width: 750px;
+    height: 170px;
+    color:  #798059;
+    flex-wrap: wrap;
+}
+
+.btn-explore{
+    width: 350px;
+    height: 70px;
+    font-size: 15px;
+    color: white;
+    background-color: #798059;
+    border: none;
+    padding: 10px;
+}
+
+.content3 {
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.gallery-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.image1 img {
+    width: 500px;
+    margin-left: 0px;
+}
+
+.pic1{
+    display: flex;
+    flex-direction: column;
+    margin-left: 100px;
+    margin-right: 100px;
+    flex-wrap: wrap;
+}
+
+.pic1 img{
+    width: 490px;
+}
+
+.pasta{
+    margin-bottom: 150px;
+}
+
+.pic2{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.pic2 img{
+    width: 500px;
+}
+
+.content4{
+    margin-top: 100px;
+    background: linear-gradient(rgba(0, 0, 0, 0.226), rgba(0, 0, 0, 0.226)), url(images/cutting.jpg) no-repeat;
+    background-position: 0% 20%;
+    background-size: cover;
+    display: flex;
+    height: 900px;
+}
+
+.section-content4 h1{
+    color: #fff;
+    font-size: 50px;
+    font-weight: 100;
+    width: 1600px;
+    margin: 150px;
+}
+
+.profile{
+    display: flex;
+    color: #fff;
+    margin-top: 300px;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.profile2{
+    margin-right: 150px;
+}
+
+.profile img{
+    width: 300px;
+}
+
+.profile2 h5{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-top: 10px;
+    font-weight: 100;
+    font-size: 15px;
+}
+
+.profile2 p{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    line-height: 30px;
+    font-weight: 100;
+    font-size: 15px;
+    font-style: italic;
+}
+
+.content5{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 120px;
+}
+
+.contact{
+    display: flex;
+    flex-direction: row;
+    background-color: #cdd8d9;
+    width: 80%;
+    height: 160px;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.contact p{
+    font-size: 30px;
+    color:  #798059;
+    font-weight: bold;
+}
+
+.btn-started{
+    width: 300px;
+    height: 70px;
+    font-size: 15px;
+    background-color:  #798059;
+    border: none;
+    color: #fff;
+    display: flex;
+}
+
+.footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    margin-top: 120px;
+    height: 250px;
+    background-color: black;
+    color: #fff;
+}
+
+.logo-footer{
+    font-size: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    color: #fff;
+}
+
+.address1{
+    width: 130px;
+    font-size: 16px;
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 30px;
+}
+
+.address2{
+    width: 150px;
+    font-size: 16px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.address3{
+    margin-top: 25px;
+    font-size: 16px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.address3 span{
+    color:  #798059;
+    border-bottom: 1px solid;
+}
+
+.number p{
+    font-size: 16px;
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 30px;
+}
